@@ -1,6 +1,6 @@
 :root {
-  --bg: #110C20;
-  --surface: #191526;
+  --bg: #040A16;
+  --surface: #040A16;
   --accent: #527DAA;
   --accent-light: #8BAACB;
   --text: #F1F5F9;
@@ -16,7 +16,7 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  scroll-behavior: smooth;
+  scroll-behavior:auto;
 }
 
 html {
@@ -51,7 +51,7 @@ header {
   top: 0;
   z-index: 100;
   border-bottom: 1px solid var(--border);
-  background: rgba(17, 12, 32, 0.94);
+  background: #040A16;
   backdrop-filter: blur(12px);
 }
 
